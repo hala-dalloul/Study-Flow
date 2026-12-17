@@ -1,0 +1,166 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>StudyFlow | قائمة الانتظار</title><meta name="description" content="متابعة إعلانات المساقات وتحديث المهام والتذكيرات من مكان واحد."><script>try{document.documentElement.dataset.theme=localStorage.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}catch{}</script>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;--bg:white;--ink:#1a1a1a;--surface:#fff;--shade:#ddc1ff22;--sub:#626068;--line:#20152920;--coral:#eb704a;--lemon:#f5f278;--lav:#ddc1ff;--shadow:0 12px 42px #2015290c;--cream:#fffcf7}
+html[data-theme=dark]{color-scheme:dark;--bg:#19171c;--ink:#fcf9f2;--surface:#29262e;--shade:#dcc0fc0c;--sub:#cdc7d5;--line:#cdc7d53d;--coral:#ff7954;--lemon:#fbf576;--lav:#dcc0fc;--cream:#29262e}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "Cairo","Segoe UI",Tahoma,Arial,sans-serif;text-align:center}
+a{text-decoration:none;color:inherit}button,input{font:inherit}button,a{cursor:pointer}button{border:0}button:disabled{opacity:.65;cursor:wait}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #9873d6;outline-offset:3px}
+nav,.wrap,.wait{width:min(90%,1240px);margin:auto}nav,.links,.row,.brand,.form{display:flex;align-items:center;gap:16px}nav{height:90px}.links{margin-inline-start:auto;gap:clamp(16px,3vw,58px);margin-inline-end:20px;font-size:15px;font-weight:600}.brand{font:bold 25px Arial;gap:9px}.logo{display:grid;align-content:center;justify-items:start;gap:3px;background:#29262e;padding:8px;border-radius:10px;width:33px;height:33px}.logo i{height:3px;width:17px;background:var(--coral);border-radius:8px}.logo i+i{width:13px;background:var(--lav)}.logo i:last-child{width:9px;background:var(--lemon)}
+.btn,.tag,.alt,#mode{display:inline-flex;align-items:center;justify-content:center;border-radius:50px;font-weight:700;padding:11px 28px;background:var(--coral);color:#1c1720;gap:12px}.btn:hover{filter:brightness(1.07);transform:translateY(-1px)}#mode{width:44px;height:44px;padding:0;background:var(--shade);border:1px solid var(--line);color:var(--ink);font:25px Arial}.alt{color:var(--ink);background:var(--surface);border:1px solid var(--line)}nav .btn{font-size:15px}.tag{font-size:14px;background:var(--lav);padding:5px 22px}.row{justify-content:center}
+.hero{position:relative;max-width:1440px;margin:auto;padding:62px 12px 0;overflow:hidden}.art{position:absolute;top:14%;right:6%;width:15%;max-width:205px}.list{right:auto;left:7%;top:26%;width:13%}svg{display:block;width:100%;height:auto}h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,4.5vw,65px);line-height:1.42;margin:22px 0 18px}p,small,.label{color:var(--sub)}.lead{font-size:clamp(16px,1.6vw,22px)}.mini,.card,.price,.note,.faq,.wait{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}.mini{display:inline-flex;align-items:center;gap:18px;padding:10px 24px;margin:26px 0;font-size:15px;line-height:1.4}.mini b+b{border-inline-start:1px solid var(--line);padding-inline-start:18px}small{display:block;font-size:14px;font-weight:400;margin-top:10px}.mini small{margin:2px 0 0;font-size:12px}
+.demo{position:relative;max-width:800px;margin:45px auto 0}.demo:before,.demo:after{content:"";position:absolute;inset:16% 1%;border:1px solid #ab93e04a;border-radius:50%;transform:rotate(12deg)}.demo:after{transform:rotate(-12deg)}.phone{position:relative;z-index:1;width:290px;margin:auto;background:var(--bg);border:9px solid #29262e;border-radius:46px;box-shadow:0 0 0 1px var(--line),0 18px 42px #15112429;padding:12px 14px 20px;text-align:right}.phone:before{content:"";position:absolute;top:10px;left:36%;width:28%;height:19px;border-radius:12px;background:#39343e}.phone>strong{display:block;padding:14px 0;border-bottom:1px solid var(--line)}.phone time{display:block;text-align:left;font:bold 11px Arial;padding-left:8px}.phone h3{font-size:21px;margin-bottom:14px}.phone small:last-child{text-align:center}.task{background:#dcc0fc38;margin:10px 0;border-radius:15px;padding:8px 15px;font-size:13px}.task b{display:block;font-size:16px}.task.new{background:var(--lemon);color:#1c1720}.task.reminder{background:#eb704a38}.note{position:absolute;z-index:2;left:4%;top:20%;width:235px;display:flex;align-items:center;gap:20px;padding:12px;font-size:16px}.note:last-child{right:4%;left:auto;top:67%}.note small{margin:0;font-size:12px}.mark{display:grid;place-items:center;width:42px;height:42px;border-radius:30px;background:var(--lav);color:#1c1720;font-weight:bold}.note:last-child .mark,.wait .tag{background:var(--lemon)}
+section{padding:78px 0}.tint,footer{background:var(--shade)}h2{font-size:clamp(26px,3vw,43px);margin:6px 0 38px;line-height:1.55}.label{font-weight:600;font-size:15px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:right}.card{padding:26px;position:relative}.card .mark{width:48px;height:36px}.card:nth-child(2) .mark{background:var(--lemon)}.card:last-child .mark{background:var(--coral)}.card h3{font-size:23px;margin:10px 0}.card p{font-size:16px}.price{position:relative;padding:25px 12px;width:min(600px,100%);margin:auto}.price strong{font-size:30px}.price p{margin:10px 0 22px}.award{position:absolute;width:80px;left:5%;top:16px}.faq{max-width:820px;margin:14px auto;padding:16px 24px;text-align:right;border-radius:16px;box-shadow:none}.faq p{font-size:16px}.wait{display:grid;grid-template-columns:1.23fr 1fr;background:var(--cream);padding:32px;align-items:center;gap:4%;text-align:right;margin-bottom:72px;border-radius:36px}.wait>div{padding:0 20px}.wait h2{margin:16px 0}.form{margin:24px 0 12px;gap:10px}.form input{border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:14px 18px;border-radius:16px;min-width:0;flex:1;text-align:right}.form button{border-radius:16px;padding:15px 26px}.trap{position:absolute;left:-9999px}.wait svg{border-radius:24px}footer{padding:32px}footer b{font:bold 24px Arial}#status{font-weight:bold;margin-top:12px}.mobile-art{display:none}
+@media(max-width:930px){.links{display:none}.brand{margin-inline-end:auto}.cards{grid-template-columns:1fr}.card{padding:16px 20px}.card h3{display:inline-block;margin:0 12px 10px;font-size:19px}.card .mark{display:inline-grid}.wait{display:flex;flex-direction:column-reverse;gap:18px;padding:14px}.wait>div{width:100%;padding:8px}.wait>svg{height:165px;width:100%;background:#dcc0fc}.wait h2{margin:6px 0;font-size:26px}.note{left:0;width:165px;font-size:14px;gap:10px}.note:last-child{right:0}.art{width:12%;right:2%}.list{left:2%;right:auto}}
+@media(max-width:660px){nav{height:72px;gap:10px}.brand{font-size:19px;gap:6px}nav .btn{padding:8px 18px;font-size:14px}.logo{transform:scale(.9)}.hero{padding-top:26px}.tag{font-size:12px;padding:6px 16px}.hero>.tag{margin-right:60px}.art{width:74px;top:10px;right:calc(50% - 150px)}.list{display:none}.mobile-art{display:block;width:51px;position:absolute;left:12px;top:6px}h1{font-size:30px;line-height:1.5;margin:20px 0 14px}.lead{font-size:15px}.mini{margin:22px 0}.row{gap:10px}.row a{padding:11px 20px;font-size:15px}.demo{margin-top:28px}.phone{zoom:.74}.note{width:135px;gap:8px;font-size:12px;padding:8px;border-radius:14px}.note small{font-size:10px}.note .mark{width:26px;height:26px}.note:last-child{top:73%}.note:first-of-type{top:11%}section{padding:42px 0}h2{font-size:23px;margin-bottom:24px}.cards{gap:14px}.card p,.faq p,.price p{font-size:14px}.price strong{font-size:23px}.award{width:48px;left:3%}.faq{padding:12px 14px}.form{flex-direction:column;margin-top:18px}.form>*{width:100%}.wait{margin-bottom:42px}.wait h2{font-size:23px}.wait p{font-size:15px}.wait small{font-size:12px}}
+@media(max-width:370px){.brand{font-size:16px}nav .btn{padding:9px 8px;font-size:12px}.row a{font-size:13px}.row a{padding:11px 14px}.note{width:112px;gap:4px}.note .mark{width:20px}.note{font-size:10px}.award{width:36px}.lead{font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><nav><a class="brand" href="#"><span class="logo"><i></i><i></i><i></i></span>StudyFlow</a><div class="links"><a href="#problem">المشكلة</a><a href="#how">كيف يعمل؟</a><a href="#price">السعر</a><a href="#faq">الأسئلة الشائعة</a></div><button type="button" id="mode" aria-label="تبديل المظهر">☾</button><a href="#waitlist" class="btn">قائمة الانتظار</a></nav>
+<main><div class="hero"><div class="art"><svg width="166" height="153" viewBox="0 0 166 153" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.0928 47.6883L69.4881 35.7662C74.6354 34.4415 79.1393 35.7662 82.9997 39.7402L121.604 27.8182C124.178 26.4935 126.108 27.8182 127.395 31.7922L142.837 95.3766C144.124 99.3506 142.837 102 138.976 103.325L96.5114 119.221C91.3641 121.87 86.2168 121.208 81.0695 117.234L42.4649 127.169C38.6044 128.493 36.0308 126.506 34.7439 121.208L25.0928 47.6883Z" fill="#DCC0FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M23.1626 39.7403C38.6045 33.1169 54.0463 30.4676 69.4882 31.7922C74.6355 31.7922 79.1393 34.4416 82.9998 39.7403C92.0076 29.1429 104.876 23.1819 121.604 21.8572L137.046 91.4026C120.318 92.7273 106.163 98.6883 94.5812 109.286C88.1471 103.987 81.713 102 75.2789 103.325L38.6045 115.247L23.1626 39.7403Z" fill="#FFF7E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M69.4883 33.7793C74.6356 33.7793 79.1394 35.7663 82.9999 39.7403L94.5813 109.286C89.434 103.987 83.6433 102 77.2092 103.325L69.4883 33.7793Z" fill="#DCC0FC"/>
+<path d="M83 39.7402L94.5814 109.286" stroke-width="2.3" stroke-linecap="round" stroke="#1C1720"/>
+<path d="M44.395 107.299C58.5501 102 70.1315 99.3507 79.1392 99.3507M100.372 101.338C110.666 93.3896 120.317 88.7533 129.325 87.4286" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M102.302 27.8183C106.163 26.4936 110.023 25.1689 113.884 23.8442L119.674 51.6624L111.953 47.6884L106.163 55.6364L102.302 27.8183Z" fill="#FF7954" stroke-width="1.7" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M55.9765 119.221L119.674 97.3636C122.248 96.039 124.178 96.7013 125.465 99.3506L127.395 105.312C128.682 107.961 128.039 109.948 125.465 111.273L61.7672 133.13H40.5347L55.9765 119.221Z" fill="#FF7954" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M55.9765 119.221L61.7672 133.13H40.5347L55.9765 119.221Z" fill="#FFF7E7" stroke-width="2" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M48.2556 127.169L50.1858 133.13H40.5347L48.2556 127.169Z" fill="#1C1720" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M113.883 99.3506L119.674 97.3636C122.248 96.039 124.178 96.7013 125.465 99.3506L127.395 105.312C128.682 107.961 128.038 109.948 125.465 111.273L119.674 113.26L113.883 99.3506Z" fill="#DCC0FC" stroke-width="2" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M65.6279 123.195L110.023 107.299" stroke-width="1.5" stroke-linecap="round" stroke="#1C1720"/>
+<path d="M19.3023 11.9221L22.0046 19.8702L28.9534 22.8507L22.0046 25.8312L19.3023 33.7793L16.5999 25.8312L10.6162 22.8507L16.5999 19.8702L19.3023 11.9221Z" fill="#FF7954" stroke-width="1.8" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M146.697 47.6884L149.014 54.6429L154.418 57.6234L149.014 60.6039L146.697 67.5585L144.381 60.6039L138.977 57.6234L144.381 54.6429L146.697 47.6884Z" fill="#DCC0FC" stroke-width="1.6" stroke-linejoin="round" stroke="#1C1720"/>
+</svg>
+</div><div class="art list"><svg width="172" height="154" viewBox="0 0 172 154" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M41 32L108 23C112 22.3334 114.333 24 115 28L128 125C128.667 129 127 131.333 123 132L55 141C51 141 48.6667 139 48 135L35 40C34.3333 35.3334 36.3333 32.6667 41 32Z" fill="#1C1720" stroke-width="3.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M38 29L105 20C109 19.3334 111.333 21 112 25L125 122C125.667 126 124 128.333 120 129L52 138C48 138 45.6667 136 45 132L32 37C31.3333 32.3334 33.3333 29.6667 38 29Z" fill="#DCC0FC" stroke-width="3.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M43 42L102 34L113 117L54 125L43 42Z" fill="#FCF9F2" stroke-width="3.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M59 26L64 25V22C63.3333 18.6667 65 16.6667 69 16L76 15C80 14.3334 82.3333 16 83 20V23L89 22L91 37L61 41L59 26Z" fill="#DCC0FC" stroke-width="3.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M55 63L61 68L70 54" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M59 87L65 92L74 78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M79 60L94 58M83 84L98 82" stroke-width="4" stroke-linecap="round" stroke="#DCC0FC"/>
+<path d="M85 133L93 113L137 65C139.667 62.3333 142.333 62.3333 145 65L151 70C153.667 72.6667 153.667 75.3333 151 78L107 126L85 133Z" fill="#1C1720" stroke-width="3.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M91 110L135 62C137.667 59.3333 140.333 59.3333 143 62L149 67C151.667 69.6667 151.667 72.3333 149 75L105 123L91 110Z" fill="#FF7954" stroke-width="3.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M91 110L105 123L83 131L91 110Z" fill="#FCF9F2" stroke-width="3.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M87 121L93 127L83 131L87 121Z" fill="#1C1720" stroke-width="2" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M132 66L146 79" stroke-width="3.5" stroke-linecap="round" stroke="#1C1720"/>
+<path d="M101 109L130 77" stroke-width="3" stroke-linecap="round" stroke="#FCF9F2"/>
+<path d="M142 25L145 32L152 35L145 38L142 45L139 38L132 35L139 32L142 25Z" fill="#FBF576" stroke-width="2.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M24 88L26 94L32 97L26 99L24 105L22 99L16 97L22 94L24 88Z" fill="#FBF576" stroke-width="2.5" stroke-linejoin="round" stroke="#1C1720"/>
+</svg>
+</div><span class="tag">قيد التطوير　•　للدراسة الجامعية</span><h1>تغيّر موعد الواجب.<br>شو الموعد الجديد؟</h1><p class="lead">مع StudyFlow كل تعديل في إعلان المساق واضح،<br>وتحديث المهمة والتذكير من نفس المكان.</p>
+<div class="mini"><b>١٫٩٩ دولار شهريًا<small>عند الإطلاق</small></b><b>حجز مجاني</b></div><div class="row"><a class="btn" href="#waitlist">قائمة الانتظار <span>←</span></a><a class="alt" href="#how">كيف يعمل؟</a></div><small>بدون دفع أو التزام بالاشتراك</small>
+<div class="demo"><div class="phone"><time>9:41</time><strong>StudyFlow</strong><small>مساق البرمجة</small><h3>تغيّر موعد التسليم</h3><div class="task">الموعد السابق<b>الخميس، ٨ مساءً</b></div><div class="task new">الموعد الجديد<b>الأربعاء، ٨ مساءً</b></div><div class="task reminder">التذكير<b>قبل التسليم بساعة</b></div><small>مثال توضيحي</small></div><aside class="note"><span class="mark">!</span><b>تقديم الموعد<small>يوم واحد</small></b></aside><aside class="note"><span class="mark">✓</span><b>تم ضبط التذكير<small>قبلها بساعة</small></b></aside></div></div>
+<section id="problem" class="tint"><div class="wrap"><div class="label">المشكلة</div><h2>أي موعد هو الصحيح؟</h2><div class="cards"><article class="card"><span class="mark">01</span><h3>الإعلان ضاع</h3><p>بين رسائل المجموعة، آخر تعديل ممكن يضيع.</p></article><article class="card"><span class="mark">02</span><h3>موعدان لنفس الواجب</h3><p>الموعد في المجموعة الأربعاء، وفي التقويم الخميس.</p></article><article class="card"><span class="mark">03</span><h3>التذكير ما تغيّر</h3><p>موعد التسليم اتقدّم والتذكير ضلّ على القديم.</p></article></div></div></section><section id="how" class=""><div class="wrap"><div class="label">كيف يعمل؟</div><h2>من إعلان المساق لخطة واضحة</h2><div class="cards"><article class="card"><span class="mark">01</span><h3>مراجعة التغيير</h3><p>مقارنة الموعدين والرجوع لإعلان المساق.</p></article><article class="card"><span class="mark">02</span><h3>تحديث المهمة</h3><div class="mobile-art"><svg width="172" height="154" viewBox="0 0 172 154" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M41 32L108 23C112 22.3334 114.333 24 115 28L128 125C128.667 129 127 131.333 123 132L55 141C51 141 48.6667 139 48 135L35 40C34.3333 35.3334 36.3333 32.6667 41 32Z" fill="#1C1720" stroke-width="3.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M38 29L105 20C109 19.3334 111.333 21 112 25L125 122C125.667 126 124 128.333 120 129L52 138C48 138 45.6667 136 45 132L32 37C31.3333 32.3334 33.3333 29.6667 38 29Z" fill="#DCC0FC" stroke-width="3.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M43 42L102 34L113 117L54 125L43 42Z" fill="#FCF9F2" stroke-width="3.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M59 26L64 25V22C63.3333 18.6667 65 16.6667 69 16L76 15C80 14.3334 82.3333 16 83 20V23L89 22L91 37L61 41L59 26Z" fill="#DCC0FC" stroke-width="3.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M55 63L61 68L70 54" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M59 87L65 92L74 78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M79 60L94 58M83 84L98 82" stroke-width="4" stroke-linecap="round" stroke="#DCC0FC"/>
+<path d="M85 133L93 113L137 65C139.667 62.3333 142.333 62.3333 145 65L151 70C153.667 72.6667 153.667 75.3333 151 78L107 126L85 133Z" fill="#1C1720" stroke-width="3.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M91 110L135 62C137.667 59.3333 140.333 59.3333 143 62L149 67C151.667 69.6667 151.667 72.3333 149 75L105 123L91 110Z" fill="#FF7954" stroke-width="3.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M91 110L105 123L83 131L91 110Z" fill="#FCF9F2" stroke-width="3.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M87 121L93 127L83 131L87 121Z" fill="#1C1720" stroke-width="2" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M132 66L146 79" stroke-width="3.5" stroke-linecap="round" stroke="#1C1720"/>
+<path d="M101 109L130 77" stroke-width="3" stroke-linecap="round" stroke="#FCF9F2"/>
+<path d="M142 25L145 32L152 35L145 38L142 45L139 38L132 35L139 32L142 25Z" fill="#FBF576" stroke-width="2.5" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M24 88L26 94L32 97L26 99L24 105L22 99L16 97L22 94L24 88Z" fill="#FBF576" stroke-width="2.5" stroke-linejoin="round" stroke="#1C1720"/>
+</svg>
+</div><p>حفظ الموعد الجديد واختيار وقت التذكير.</p></article><article class="card"><span class="mark">03</span><h3>تقسيم الواجب</h3><p>خطة من ٣–٥ خطوات قابلة للتعديل.</p></article></div></div></section>
+<section id="price" class="tint"><div class="wrap"><div class="label">السعر المقترح عند الإطلاق</div><h2>اشتراك واحد لمتابعة المساقات</h2><div class="price"><div class="award"><svg width="172" height="154" viewBox="0 0 172 154" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M68 90L92 98L81 137L71 125L57 129L68 90Z" fill="#1C1720" stroke-width="4" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M66 87L90 95L79 134L69 122L55 126L66 87Z" fill="#DCC0FC" stroke-width="4" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M88 95L111 89L123 129L108 125L99 137L88 95Z" fill="#1C1720" stroke-width="4" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M86 92L109 86L121 126L106 122L97 134L86 92Z" fill="#FF7954" stroke-width="4" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M76.9998 28C78.3331 24.6667 79.9998 24.6667 81.9998 28L102 54L136 56C140 56 140.666 57.6667 138 61L117 87L123 117C123.666 121 122.333 122 119 120L87.9998 106L58.9998 123C55.6664 125 54.3331 124 54.9998 120L56.9998 88L31.9998 68C28.6664 65.3333 28.9998 63.3333 32.9998 62L64.9998 54L76.9998 28Z" fill="#1C1720" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M74.9998 24C76.3331 20.6667 77.9998 20.6667 79.9998 24L99.9998 50L134 52C138 52 138.666 53.6667 136 57L115 83L121 113C121.666 117 120.333 118 117 116L85.9998 102L56.9998 119C53.6664 121 52.3331 120 52.9998 116L54.9998 84L29.9998 64C26.6664 61.3333 26.9998 59.3333 30.9998 58L62.9998 50L74.9998 24Z" fill="#FBF576" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M67 55L77 33L87 46" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#FCF9F2"/>
+<path d="M66 76L79 87L101 62" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M30 21C31.3333 27.6667 35 32 41 34C35 35.3333 31.3333 39.3333 30 46C28.6667 40 25 36 19 34C25 32 28.6667 27.6667 30 21Z" fill="#FBF576" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#1C1720"/>
+<path d="M138 16C139.333 21.3333 142.667 24.6667 148 26C142.667 27.3333 139.333 31 138 37C136.667 31.6667 133.333 28 128 26C133.333 24.6667 136.667 21.3333 138 16Z" fill="#FBF576" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#1C1720"/>
+</svg>
+</div><strong>١٫٩٩ دولار شهريًا</strong><p>متابعة التعديلات والتذكيرات وخطط الواجبات</p><a class="btn" href="#waitlist">قائمة الانتظار <span>←</span></a><small>الحجز عند فتح التسجيل مجاني وغير ملزم</small></div></div></section>
+<section id="faq"><div class="wrap"><div class="label">قبل التسجيل</div><h2>الأسئلة الشائعة</h2><div class="faq"><b>هل التطبيق متاح الآن؟</b><p>لسّه قيد التطوير. دعوة التجربة بتوصل بالبريد.</p></div><div class="faq"><b>هل لازم أدفع للحجز؟</b><p>الحجز مجاني وما بنطلب بيانات دفع.</p></div><div class="faq"><b>هل بيتغيّر موعد مهمتي تلقائيًا؟</b><p>لا، الموعد بيتغيّر بعد مراجعة التعديل واعتماده.</p></div><div class="faq"><b>هل بقدر أعدّل خطة الواجب؟</b><p>نعم، كل خطوة قابلة للتعديل قبل الحفظ.</p></div></div></section>
+<div class="wait" id="waitlist"><div><span class="tag">وصول مبكر</span><h2>الانضمام لقائمة الانتظار</h2><p>دعوة التجربة بتوصل على البريد الإلكتروني.</p>
+<form id="signup" method="post" action="#waitlist"><div class="form"><input id="mail" type="email" dir="ltr" required maxlength="254" autocomplete="email" aria-label="البريد الإلكتروني" placeholder="البريد الإلكتروني"><button class="btn" id="submit">حجز مكان ←</button></div><input class="trap" tabindex="-1" autocomplete="off" id="website" aria-hidden="true"></form><div id="status" role="status"></div><small>عند فتح التسجيل بنستخدم البريد لإرسال دعوة التجربة، وبنسجّل مصدر الزيارة بمعرّف عشوائي لقياس الإقبال.</small></div><svg width="492" height="424" viewBox="0 0 492 424" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_110_311)">
+<rect width="492" height="424" rx="30" fill="#DDC1FF"/>
+<mask id="stroke0_110_311" fill="white">
+<path d="M506 212C506 349.519 389.594 461 246 461C102.406 461 -14 349.519 -14 212C-14 74.4811 102.406 -37 246 -37C389.594 -37 506 74.4811 506 212Z"/>
+</mask>
+<ellipse opacity="0.72" cx="246" cy="212" rx="260" ry="249" stroke-width="2" stroke="#AB93E0" mask="url(#stroke0_110_311)"/>
+<mask id="stroke1_110_311" fill="white">
+<path d="M454 212C454 321.905 360.875 411 246 411C131.125 411 38 321.905 38 212C38 102.095 131.125 13 246 13C360.875 13 454 102.095 454 212Z"/>
+</mask>
+<ellipse opacity="0.6" cx="246" cy="212" rx="208" ry="199" stroke-width="2" stroke="#AB93E0" mask="url(#stroke1_110_311)"/>
+<circle cx="419.5" cy="82.5" r="11.5" fill="#F5F278"/>
+<circle cx="52.5" cy="310.5" r="6.5" fill="#EB704A"/>
+<circle cx="411" cy="341" r="4" fill="#1A1A1A"/>
+<rect x="62" y="91" width="22" height="2" rx="1" fill="#694991"/>
+<rect x="72" y="81" width="2" height="22" rx="1" fill="#694991"/>
+<rect x="427" y="309" width="14" height="2" rx="1" fill="#694991"/>
+<rect x="433" y="303" width="2" height="14" rx="1" fill="#694991"/>
+<rect x="100" y="109" width="318" height="161" rx="23" transform="rotate(10 100 109)" fill="#AB93E0"/>
+<g filter="url(#filter0_d_110_311)">
+<g clip-path="url(#clip1_110_311)">
+<rect x="72" y="159" width="330" height="156" rx="22" transform="rotate(-9 72 159)" fill="white"/>
+<rect x="103.83" y="187.37" width="90" height="90" rx="24" transform="rotate(-9 103.83 187.37)" fill="#F5F278"/>
+<path d="M160.018 250.811C155.935 251.458 152.366 251.618 149.311 251.292C146.256 250.966 143.646 250.046 141.483 248.533C139.358 247.047 137.616 244.893 136.258 242.07C134.894 239.215 133.869 235.615 133.18 231.269C132.518 227.088 132.465 223.451 133.022 220.359C133.611 217.262 134.767 214.649 136.488 212.521C138.242 210.387 140.489 208.698 143.228 207.454C145.995 206.172 149.222 205.239 152.91 204.655C158.013 203.847 162.309 203.909 165.798 204.841C169.314 205.735 172.089 207.591 174.121 210.408C176.181 213.186 177.586 216.946 178.337 221.687L178.455 222.428C178.835 224.831 179.029 226.91 179.037 228.663C179.045 230.417 178.891 231.893 178.574 233.09C178.252 234.255 177.746 235.213 177.055 235.963C176.364 236.714 175.512 237.304 174.5 237.735C173.489 238.165 172.324 238.484 171.007 238.693C169.756 238.891 168.649 238.931 167.685 238.814C166.717 238.664 165.902 238.421 165.242 238.087C164.576 237.72 164.042 237.332 163.64 236.924C163.049 237.456 162.329 238.025 161.481 238.632C160.659 239.201 159.762 239.715 158.788 240.173C157.842 240.592 156.908 240.875 155.987 241.021C154.867 241.199 153.812 241.248 152.821 241.168C151.829 241.089 150.897 240.849 150.023 240.447C149.177 240.007 148.418 239.368 147.745 238.53C147.073 237.691 146.476 236.588 145.955 235.219C145.435 233.85 145.018 232.178 144.705 230.203C144.257 227.371 144.194 224.951 144.517 222.943C144.84 220.934 145.637 219.357 146.906 218.211C148.171 217.032 149.972 216.257 152.309 215.887C153.297 215.731 154.36 215.731 155.499 215.888C156.638 216.045 157.548 216.255 158.231 216.518L158.075 215.531L164.692 214.483L166.194 223.964C166.538 226.137 166.85 227.894 167.13 229.233C167.404 230.539 167.692 231.506 167.994 232.133C168.329 232.755 168.712 233.15 169.144 233.318C169.608 233.481 170.17 233.51 170.828 233.406C171.421 233.312 171.915 233.132 172.312 232.867C172.736 232.564 173.047 232.076 173.244 231.403C173.442 230.731 173.504 229.742 173.433 228.437C173.394 227.127 173.208 225.419 172.874 223.311L172.749 222.521C172.295 219.657 171.599 217.287 170.661 215.41C169.755 213.529 168.548 212.083 167.038 211.074C165.528 210.064 163.675 209.446 161.479 209.22C159.284 208.995 156.688 209.119 153.692 209.593C150.696 210.068 148.112 210.798 145.939 211.783C143.794 212.73 142.077 214.032 140.786 215.687C139.524 217.305 138.696 219.326 138.304 221.75C137.907 224.142 137.977 227.033 138.514 230.424C139.077 233.98 139.875 236.891 140.909 239.157C141.971 241.385 143.303 243.081 144.904 244.245C146.539 245.403 148.537 246.082 150.897 246.282C153.257 246.482 156.034 246.329 159.228 245.823C159.754 245.74 160.424 245.6 161.237 245.404C162.055 245.241 162.919 245.053 163.831 244.841C164.742 244.629 165.538 244.436 166.219 244.26L167.157 249.225C166.509 249.395 165.73 249.586 164.818 249.798C163.94 250.004 163.075 250.192 162.224 250.36C161.379 250.562 160.643 250.712 160.018 250.811ZM156.205 235.368C156.699 235.289 157.248 235.135 157.853 234.904C158.452 234.64 159.046 234.344 159.635 234.014C160.219 233.652 160.754 233.297 161.239 232.95C161.079 232.368 160.906 231.704 160.72 230.957C160.535 230.21 160.36 229.428 160.197 228.61C160.034 227.792 159.889 226.988 159.764 226.198L158.974 221.21C158.52 221.113 157.921 221.056 157.175 221.039C156.458 220.984 155.819 221.001 155.26 221.09C153.91 221.303 152.898 221.734 152.224 222.38C151.578 222.989 151.19 223.843 151.061 224.944C150.964 226.039 151.049 227.426 151.315 229.105C151.539 230.521 151.823 231.674 152.167 232.565C152.538 233.417 152.927 234.064 153.335 234.506C153.775 234.942 154.241 235.223 154.734 235.347C155.221 235.439 155.711 235.446 156.205 235.368Z" fill="#1A1A1A"/>
+<rect x="215.761" y="190.904" width="80" height="8" rx="4" transform="rotate(-9 215.761 190.904)" fill="#1A1A1A"/>
+<rect x="219.202" y="212.633" width="67" height="6" rx="3" transform="rotate(-9 219.202 212.633)" fill="#ABA1B5"/>
+<rect x="222.019" y="230.411" width="47" height="6" rx="3" transform="rotate(-9 222.019 230.411)" fill="#C9C0D1"/>
+<rect x="311.029" y="140.378" width="1.5" height="5" rx="0.75" transform="rotate(-9 311.029 140.378)" fill="#ADA0B7"/>
+<rect x="312.751" y="151.243" width="1.5" height="5" rx="0.75" transform="rotate(-9 312.751 151.243)" fill="#ADA0B7"/>
+<rect x="314.472" y="162.107" width="1.5" height="5" rx="0.75" transform="rotate(-9 314.472 162.107)" fill="#ADA0B7"/>
+<rect x="316.192" y="172.972" width="1.5" height="5" rx="0.75" transform="rotate(-9 316.192 172.972)" fill="#ADA0B7"/>
+<rect x="317.913" y="183.836" width="1.5" height="5" rx="0.75" transform="rotate(-9 317.913 183.836)" fill="#ADA0B7"/>
+<rect x="319.634" y="194.701" width="1.5" height="5" rx="0.75" transform="rotate(-9 319.634 194.701)" fill="#ADA0B7"/>
+<rect x="321.354" y="205.566" width="1.5" height="5" rx="0.75" transform="rotate(-9 321.354 205.566)" fill="#ADA0B7"/>
+<rect x="323.075" y="216.43" width="1.5" height="5" rx="0.75" transform="rotate(-9 323.075 216.43)" fill="#ADA0B7"/>
+<rect x="324.796" y="227.295" width="1.5" height="5" rx="0.75" transform="rotate(-9 324.796 227.295)" fill="#ADA0B7"/>
+<rect x="326.517" y="238.159" width="1.5" height="5" rx="0.75" transform="rotate(-9 326.517 238.159)" fill="#ADA0B7"/>
+<rect x="328.237" y="249.024" width="1.5" height="5" rx="0.75" transform="rotate(-9 328.237 249.024)" fill="#ADA0B7"/>
+<circle cx="309.045" cy="121.456" r="9" fill="#DDC1FF"/>
+<circle cx="333.449" cy="275.535" r="9" fill="#DDC1FF"/>
+<circle cx="365.537" cy="190.468" r="22" fill="#DDC1FF"/>
+<circle cx="365.536" cy="190.468" r="7" fill="#1A1A1A"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_110_311" x="48" y="96.3767" width="398.341" height="253.703" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="13"/>
+<feGaussianBlur stdDeviation="12"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.22 0 0 0 0 0.12 0 0 0 0 0.33 0 0 0 0.19 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_110_311"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_110_311" result="shape"/>
+</filter>
+<clipPath id="clip0_110_311">
+<rect width="492" height="424" rx="30" fill="white"/>
+</clipPath>
+<clipPath id="clip1_110_311">
+<rect x="72" y="159" width="330" height="156" rx="22" transform="rotate(-9 72 159)" fill="white"/>
+</clipPath>
+</defs>
+</svg>
+</div></main>
+<footer><b>StudyFlow</b><p>متابعة إعلانات المساقات والواجبات</p></footer>
+<script>
+const el=id=>document.getElementById(id), mode=el('mode'),root=document.documentElement;
+function theme(dark){root.dataset.theme=dark?'dark':'light';mode.textContent=dark?'☀':'☾';mode.setAttribute('aria-label',dark?'تفعيل المظهر الفاتح':'تفعيل المظهر الداكن')}
+theme(root.dataset.theme==='dark');mode.onclick=()=>{theme(root.dataset.theme!=='dark');try{localStorage.theme=root.dataset.theme}catch{}};
+const apiBase='';
+const params=new URLSearchParams(location.search),preview=!apiBase||location.protocol==='file:'||params.get('src')==='preview';
+let id=crypto.randomUUID(),src=params.get('src')||'unknown';
+if(!preview)try{if(localStorage.sfVisitor){id=localStorage.sfVisitor;src=localStorage.sfOrigin||'unknown'}else{localStorage.sfVisitor=id;localStorage.sfOrigin=src}}catch{}
+async function post(path,data){const res=await fetch(apiBase+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,src,...data}),signal:AbortSignal.timeout(15000)});if(res.status===409)throw Error("duplicate");if(!res.ok||!(await res.json()).ok)throw Error()}
+if(!preview)post('/visit',{}).catch(()=>{});else {el('mail').disabled=true;el('submit').disabled=true;el('submit').textContent='قريبًا';el('status').textContent='التسجيل لم يُفتح بعد. ما بنجمع أي بيانات حاليًا.';}
+el('signup').onsubmit=async e=>{e.preventDefault();if(preview||el('submit').disabled)return;
+const email=el('mail').value.trim(),status=el('status');
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){status.textContent='يرجى التحقق من عنوان البريد.';return}
+el('submit').disabled=true;status.textContent='جارٍ الحجز…';
+try{await post('/join',{email,website:el('website').value});el('signup').hidden=true;status.textContent='تم تأكيد الحجز في قائمة الانتظار. الدعوة بتوصل بالبريد عند فتح التجربة.'}
+catch(ex){status.textContent=ex.message==="duplicate"?'تم الحجز مسبقًا من هذا المتصفح ببريد مختلف.':'تعذّر تأكيد الحجز. يرجى التحقق من الاتصال والمحاولة مجددًا.';el('submit').disabled=false}};
+</script></body></html>
