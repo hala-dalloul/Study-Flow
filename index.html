@@ -79,10 +79,10 @@ section{padding:78px 0}.tint,footer{background:var(--shade)}h2{font-size:clamp(2
 <path d="M30 21C31.3333 27.6667 35 32 41 34C35 35.3333 31.3333 39.3333 30 46C28.6667 40 25 36 19 34C25 32 28.6667 27.6667 30 21Z" fill="#FBF576" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#1C1720"/>
 <path d="M138 16C139.333 21.3333 142.667 24.6667 148 26C142.667 27.3333 139.333 31 138 37C136.667 31.6667 133.333 28 128 26C133.333 24.6667 136.667 21.3333 138 16Z" fill="#FBF576" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#1C1720"/>
 </svg>
-</div><strong>١٫٩٩ دولار شهريًا</strong><p>متابعة التعديلات والتذكيرات وخطط الواجبات</p><a class="btn" href="#waitlist">قائمة الانتظار <span>←</span></a><small>الحجز عند فتح التسجيل مجاني وغير ملزم</small></div></div></section>
+</div><strong>١٫٩٩ دولار شهريًا</strong><p>متابعة التعديلات والتذكيرات وخطط الواجبات</p><a class="btn" href="#waitlist">قائمة الانتظار <span>←</span></a><small>الحجز مجاني وغير ملزم</small></div></div></section>
 <section id="faq"><div class="wrap"><div class="label">قبل التسجيل</div><h2>الأسئلة الشائعة</h2><div class="faq"><b>هل التطبيق متاح الآن؟</b><p>لسّه قيد التطوير. دعوة التجربة بتوصل بالبريد.</p></div><div class="faq"><b>هل لازم أدفع للحجز؟</b><p>الحجز مجاني وما بنطلب بيانات دفع.</p></div><div class="faq"><b>هل بيتغيّر موعد مهمتي تلقائيًا؟</b><p>لا، الموعد بيتغيّر بعد مراجعة التعديل واعتماده.</p></div><div class="faq"><b>هل بقدر أعدّل خطة الواجب؟</b><p>نعم، كل خطوة قابلة للتعديل قبل الحفظ.</p></div></div></section>
 <div class="wait" id="waitlist"><div><span class="tag">وصول مبكر</span><h2>الانضمام لقائمة الانتظار</h2><p>دعوة التجربة بتوصل على البريد الإلكتروني.</p>
-<form id="signup" method="post" action="#waitlist"><div class="form"><input id="mail" type="email" dir="ltr" required maxlength="254" autocomplete="email" aria-label="البريد الإلكتروني" placeholder="البريد الإلكتروني"><button class="btn" id="submit">حجز مكان ←</button></div><input class="trap" tabindex="-1" autocomplete="off" id="website" aria-hidden="true"></form><div id="status" role="status"></div><small>عند فتح التسجيل بنستخدم البريد لإرسال دعوة التجربة، وبنسجّل مصدر الزيارة بمعرّف عشوائي لقياس الإقبال.</small></div><svg width="492" height="424" viewBox="0 0 492 424" fill="none" xmlns="http://www.w3.org/2000/svg">
+<form id="signup" method="post" action="#waitlist"><div class="form"><input id="mail" type="email" dir="ltr" required maxlength="254" autocomplete="email" aria-label="البريد الإلكتروني" placeholder="البريد الإلكتروني"><button class="btn" id="submit">حجز مكان ←</button></div><input class="trap" tabindex="-1" autocomplete="off" id="website" aria-hidden="true"></form><div id="status" role="status"></div><small>بنستخدم البريد لإرسال دعوة التجربة، وبنسجّل مصدر الزيارة بمعرّف عشوائي لقياس الإقبال.</small></div><svg width="492" height="424" viewBox="0 0 492 424" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0_110_311)">
 <rect width="492" height="424" rx="30" fill="#DDC1FF"/>
 <mask id="stroke0_110_311" fill="white">
@@ -151,16 +151,22 @@ section{padding:78px 0}.tint,footer{background:var(--shade)}h2{font-size:clamp(2
 const el=id=>document.getElementById(id), mode=el('mode'),root=document.documentElement;
 function theme(dark){root.dataset.theme=dark?'dark':'light';mode.textContent=dark?'☀':'☾';mode.setAttribute('aria-label',dark?'تفعيل المظهر الفاتح':'تفعيل المظهر الداكن')}
 theme(root.dataset.theme==='dark');mode.onclick=()=>{theme(root.dataset.theme!=='dark');try{localStorage.theme=root.dataset.theme}catch{}};
-const apiBase='';
+const apiBase='https://script.google.com/macros/s/AKfycbxlYph-l2hD9m5rHQrECme6LCU59tuXkvMvhY5t4RjTMqnrRXxhXpmMHiXd27JIkAoE/exec';
 const params=new URLSearchParams(location.search),preview=!apiBase||location.protocol==='file:'||params.get('src')==='preview';
 let id=crypto.randomUUID(),src=params.get('src')||'unknown';
-if(!preview)try{if(localStorage.sfVisitor){id=localStorage.sfVisitor;src=localStorage.sfOrigin||'unknown'}else{localStorage.sfVisitor=id;localStorage.sfOrigin=src}}catch{}
-async function post(path,data){const res=await fetch(apiBase+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,src,...data}),signal:AbortSignal.timeout(15000)});if(res.status===409)throw Error("duplicate");if(!res.ok||!(await res.json()).ok)throw Error()}
-if(!preview)post('/visit',{}).catch(()=>{});else {el('mail').disabled=true;el('submit').disabled=true;el('submit').textContent='قريبًا';el('status').textContent='التسجيل لم يُفتح بعد. ما بنجمع أي بيانات حاليًا.';}
+if(!preview&&src!=='qa')try{if(localStorage.sfVisitor){id=localStorage.sfVisitor;src=localStorage.sfOrigin||'unknown'}else{localStorage.sfVisitor=id;localStorage.sfOrigin=src}}catch{}
+async function post(path,data){
+ const action=path==='/join'?'join':'visit';
+ const res=await fetch(apiBase,{method:'POST',credentials:'omit',redirect:'follow',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action,id,src,...data}),signal:AbortSignal.timeout(35000)});
+ if(!res.ok)throw Error('network');
+ const result=await res.json();
+ if(result.ok!==true)throw Error(result.reason||'retry');
+}
+if(!preview)post('/visit',{}).catch(()=>setTimeout(()=>post('/visit',{}).catch(()=>{}),4000));else {el('mail').disabled=true;el('submit').disabled=true;el('submit').textContent='قريبًا';el('status').textContent='معاينة فقط. التسجيل متوقف في وضع المعاينة.';}
 el('signup').onsubmit=async e=>{e.preventDefault();if(preview||el('submit').disabled)return;
 const email=el('mail').value.trim(),status=el('status');
 if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){status.textContent='يرجى التحقق من عنوان البريد.';return}
 el('submit').disabled=true;status.textContent='جارٍ الحجز…';
 try{await post('/join',{email,website:el('website').value});el('signup').hidden=true;status.textContent='تم تأكيد الحجز في قائمة الانتظار. الدعوة بتوصل بالبريد عند فتح التجربة.'}
-catch(ex){status.textContent=ex.message==="duplicate"?'تم الحجز مسبقًا من هذا المتصفح ببريد مختلف.':'تعذّر تأكيد الحجز. يرجى التحقق من الاتصال والمحاولة مجددًا.';el('submit').disabled=false}};
+catch(ex){status.textContent=ex.message==='email'?'يرجى التحقق من صيغة البريد الإلكتروني.':ex.message==="duplicate"?'تم الحجز مسبقًا من هذا المتصفح ببريد مختلف.':'تعذّر تأكيد الحجز. يرجى التحقق من الاتصال والمحاولة مجددًا.';el('submit').disabled=false}};
 </script></body></html>
